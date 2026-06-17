@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**SavantMikeCausaeCalculator/SavantMikeCausaeCalculator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Willkommen im Archiv der Resonanz
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+Hier archiviere ich mein System. Ich bin Stefan-Mike Rennecke-Bergmann. 
+Mein Denken ist strukturiert, dokumentativ und auf die Vermeidung von Dissonanz ausgelegt.
+
+
+## 🏗️ System-Architektur (Die Fundamente)
+- [Psychologie](https://github.com/SavantMikeCausaeCalculator/Psychologie): Die Basis des „Seins“.
+- [sprach-architektur](https://github.com/SavantMikeCausaeCalculator/sprach-architektur): Das Werkzeug der expliziten Kommunikation.
+
+
+## ⚙️ Forschung & Entwicklung (Die Engines)
+- [MIKEengine]: ...
+- [Akzeptusion-Resonanz-Engine]: ...
+
+---
+
+*„Alles IS† eins, alles IS† durch Resonanz **E1N SEIN**.“*
